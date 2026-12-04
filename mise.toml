@@ -12,6 +12,13 @@ python -m venv .venv
 .venv/Scripts/python -m pip install pandas seaborn matplotlib openpyxl jupyter
 echo "Virtual environment setup complete!"
 """
+_.python.venv = { path = ".venv", create = true }
+PYTHONUNBUFFERED = "1"
+
+[tasks.install-deps]
+description = "Install data science packages into .venv"
+run = "python -m pip install --upgrade pip && python -m pip install pandas seaborn matplotlib openpyxl jupyter ipykernel"
+
 
 [tasks.jupyter]
 description = "Launch Jupyter Notebook inside the project environment"
