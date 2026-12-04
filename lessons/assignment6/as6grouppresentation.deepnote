@@ -1,0 +1,36 @@
+environment: {}
+execution: {}
+metadata:
+  createdAt: 2026-12-03T23:30:37.451Z
+  modifiedAt: 2026-12-04T00:03:25.808Z
+  snapshotHash: sha256:4a92673d3ffc180a79076ba43066f503ab825f45066e6673b2fdee0ab7ecd09f
+project:
+  id: 7a362b72-2f3a-4ab4-9715-a8da9dbe19ee
+  name: as6grouppresentation
+  notebooks:
+    - blocks:
+        - id: 42e365b7-a903-454b-8f8b-b5149613ad9f
+          blockGroup: c6a1ba66-a263-4aec-a42e-528fc0f1d2d6
+          sortingKey: "000000"
+          contentHash: sha256:985ae7680eef70505a7aad736cabb2986b1cd4d1969133aca1f3d8faa7522ae4
+          type: code
+          content: "import pandas as pd\r
+
+            \r
+
+            url = (\"https://raw.githubusercontent.com/StackExchange/Survey/main/\"\r
+
+            \    \"packages/archive/2025/results.csv\"\r
+
+            \      )\r
+
+            df = pd.read_csv(url, low_memory=True)\r
+
+            print(df.shape)\r
+
+            df.head()"
+          metadata: {}
+      executionMode: block
+      id: 81d8bbdb-3177-4837-bef4-23230135e9a0
+      name: Notebook 1
+version: 1.0.0

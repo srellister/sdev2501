@@ -1,9 +1,9 @@
-[]
+[tools]
 python = "3.11"
 
 [env]
+_.python.venv = { path = ".venv", create = true }
 PYTHONUNBUFFERED = "1"
-
 [tasks.setup]
 description = "Create virtual environment and install Jupyter, Pandas, and Seaborn"
 run = """
